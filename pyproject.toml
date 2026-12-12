@@ -1,0 +1,33 @@
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "frappe_rtl_shield"
+authors = [
+    { name = "MaxFuzion Custom Solutions", email = "hello@maxfuzion.com" }
+]
+description = "Scoped Urdu & Arabic RTL styling, LTR numeric isolation, and translation-collision hygiene for Frappe & ERPNext v15/v16."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { file = "LICENSE" }
+dynamic = ["version"]
+dependencies = []
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Framework :: Frappe",
+    "Topic :: Software Development :: Internationalization",
+]
+
+[project.urls]
+Homepage = "https://maxfuzion.com"
+Documentation = "https://github.com/maxfuzion/frappe-rtl-shield#readme"
+Repository = "https://github.com/maxfuzion/frappe-rtl-shield"
+Issues = "https://github.com/maxfuzion/frappe-rtl-shield/issues"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<17.0.0"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

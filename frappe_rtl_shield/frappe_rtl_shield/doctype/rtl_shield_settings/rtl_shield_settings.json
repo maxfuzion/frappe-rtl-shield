@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "creation": "2026-12-12 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "section_layers",
+  "enable_grid_hygiene",
+  "enable_ltr_isolation",
+  "enable_nav_mirroring",
+  "enable_print_guard",
+  "enable_label_collision_guard"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "description": "Master switch for Frappe RTL Shield (only applies when user session language is Urdu, Arabic, or RTL).",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable RTL Shield"
+  },
+  {
+   "fieldname": "section_layers",
+   "fieldtype": "Section Break",
+   "label": "Hygiene Layers"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_grid_hygiene",
+   "fieldtype": "Check",
+   "label": "Desk Grid & Form Alignment"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_ltr_isolation",
+   "fieldtype": "Check",
+   "label": "LTR Technical Field Isolation (Phones, Emails, Currency, SKUs)"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_nav_mirroring",
+   "fieldtype": "Check",
+   "label": "Sidebar, Breadcrumb & Filter Mirroring"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_print_guard",
+   "fieldtype": "Check",
+   "label": "Print Format RTL Guard"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_label_collision_guard",
+   "fieldtype": "Check",
+   "label": "Urdu & Arabic Translation Collision Shield"
+  }
+ ],
+ "issingle": 1,
+ "modified": "2026-12-12 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Frappe RTL Shield",
+ "name": "RTL Shield Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

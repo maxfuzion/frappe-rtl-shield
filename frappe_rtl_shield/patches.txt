@@ -1,0 +1,5 @@
+[pre_model_sync]
+# Lightweight Single DocType only.
+
+[post_model_sync]
+# Zero core DocType mutations.

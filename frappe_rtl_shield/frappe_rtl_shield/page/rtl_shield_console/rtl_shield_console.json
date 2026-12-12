@@ -1,0 +1,18 @@
+{
+ "creation": "2026-12-12 00:00:00.000000",
+ "doctype": "Page",
+ "icon": "align-right",
+ "modified": "2026-12-12 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Frappe RTL Shield",
+ "name": "rtl-shield-console",
+ "owner": "Administrator",
+ "page_name": "rtl-shield-console",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "standard": "Yes",
+ "title": "RTL Shield Console"
+}

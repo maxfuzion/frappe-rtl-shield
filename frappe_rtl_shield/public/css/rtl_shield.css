@@ -1,0 +1,101 @@
+/*
+ * frappe-rtl-shield v1.0.0 — MIT License (MaxFuzion Custom Solutions)
+ * Strictly scoped under html[data-mf-rtl-shield="1"] so LTR/English sessions have 0ms visual impact.
+ */
+
+/* 1. Desk Grid & Form Alignment Hygiene */
+html[data-mf-rtl-shield="1"][data-mf-rtl-grid="1"] .grid-row .data-row,
+html[data-mf-rtl-shield="1"][data-mf-rtl-grid="1"] .grid-heading-row {
+  direction: rtl;
+  text-align: right;
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-grid="1"] .form-grid .grid-static-col,
+html[data-mf-rtl-shield="1"][data-mf-rtl-grid="1"] .list-row-col {
+  text-align: right;
+  padding-inline: 10px;
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-grid="1"] .awesomplete > ul {
+  text-align: right;
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-grid="1"] select.form-control {
+  background-position: left 0.75rem center;
+  padding-inline-end: 0.75rem;
+  padding-inline-start: 2rem;
+}
+
+/* 2. LTR Technical Field Isolation (keeps emails, phones, SKUs, IBANs, numbers legible inside RTL) */
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] input[type="email"],
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] input[type="tel"],
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] input[type="url"],
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] .frappe-control[data-fieldtype="Phone"] input,
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] .frappe-control[data-fieldtype="Currency"] input,
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] .frappe-control[data-fieldtype="Float"] input,
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] .frappe-control[data-fieldtype="Int"] input,
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] .frappe-control[data-fieldtype="Percent"] input,
+html[data-mf-rtl-shield="1"][data-mf-rtl-ltr-fields="1"] .mf-rtl-ltr-isolate {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 3. Navigation, Breadcrumb & Filter Bar Mirroring */
+html[data-mf-rtl-shield="1"][data-mf-rtl-nav="1"] .navbar-breadcrumbs li::after,
+html[data-mf-rtl-shield="1"][data-mf-rtl-nav="1"] .breadcrumb-item + .breadcrumb-item::before {
+  transform: scaleX(-1);
+  display: inline-block;
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-nav="1"] .sidebar-toggle-btn svg,
+html[data-mf-rtl-shield="1"][data-mf-rtl-nav="1"] .collapse-indicator svg {
+  transform: scaleX(-1);
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-nav="1"] .standard-filter-section .form-group {
+  margin-inline-end: 8px;
+  margin-inline-start: 0;
+}
+
+/* 4. Print Format RTL Guard */
+html[data-mf-rtl-shield="1"][data-mf-rtl-print="1"] .print-format {
+  direction: rtl;
+  text-align: right;
+  font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif;
+  line-height: 1.65;
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-print="1"] .print-format table th,
+html[data-mf-rtl-shield="1"][data-mf-rtl-print="1"] .print-format table td {
+  text-align: right;
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-print="1"] .print-format .text-right,
+html[data-mf-rtl-shield="1"][data-mf-rtl-print="1"] .print-format .currency-cell {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 5. Urdu & Arabic Translation Collision Shield */
+html[data-mf-rtl-shield="1"][data-mf-rtl-labels="1"] .page-actions .btn,
+html[data-mf-rtl-shield="1"][data-mf-rtl-labels="1"] .standard-actions .btn {
+  white-space: nowrap;
+  padding-inline: 12px;
+  line-height: 1.45;
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-labels="1"] .control-label {
+  line-height: 1.6;
+  margin-bottom: 5px;
+}
+
+html[data-mf-rtl-shield="1"][data-mf-rtl-labels="1"] .list-row-head .list-row-col {
+  line-height: 1.5;
+  overflow: visible;
+}
