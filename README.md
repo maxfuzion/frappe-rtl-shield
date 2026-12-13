@@ -25,5 +25,11 @@ bench --site your-site.com install-app frappe_rtl_shield
 bench --site your-site.com migrate
 ```
 
+## Live Browser Sandbox & Companion Tools (MIT)
+- **Live Sandbox (EN / RU):** https://maxfuzion.com/tools/rtl-shield
+- [frappe-sec-audit](https://github.com/maxfuzion/frappe-sec-audit) — 24-check Security, RBAC & MariaDB Auditor ([Sandbox](https://maxfuzion.com/tools/sec-audit))
+- [frappe-backup-verifier](https://github.com/maxfuzion/frappe-backup-verifier) — Backup Integrity & ISO-27001 RPO Guard ([Sandbox](https://maxfuzion.com/tools/backup-verifier))
+- [frappe-tax-diagnostics](https://github.com/maxfuzion/frappe-tax-diagnostics) — ZATCA TLV QR & FBR Pakistan E-Invoicing Validator ([Sandbox](https://maxfuzion.com/tools/tax-diagnostics))
+
 ## License
 MIT © MaxFuzion Custom Solutions

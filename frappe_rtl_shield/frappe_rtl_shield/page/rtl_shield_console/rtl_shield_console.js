@@ -100,7 +100,7 @@ frappe.pages["rtl-shield-console"].on_page_load = function (wrapper) {
 
       <div class="mf-rtl-card" style="background:#f7fafd;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:13px;color:#475569;">
         <div><strong>frappe-rtl-shield</strong> (MIT Open Source) by <strong>MaxFuzion Custom Solutions</strong> · Pure CSS/JS RTL hygiene — zero core route overrides.</div>
-        <a href="https://maxfuzion.com/connect" target="_blank" rel="noopener noreferrer" style="color:#005f9e;font-weight:700;text-decoration:none;">Need enterprise bilingual ERPNext rollouts across Pakistan or GCC? Talk to MaxFuzion →</a>
+        <a href="https://maxfuzion.com/#contact" target="_blank" rel="noopener noreferrer" style="color:#005f9e;font-weight:700;text-decoration:none;">Need enterprise bilingual ERPNext rollouts across Pakistan or GCC? Talk to MaxFuzion →</a>
       </div>
     `);
 
